@@ -1,0 +1,97 @@
+# =========================
+
+# 🔹 Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+
+venv/
+.env/
+.venv/
+
+# Distribuição / build
+
+build/
+dist/
+*.egg-info/
+
+# =========================
+
+# 🔹 Jupyter / PLN
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# 🔹 Streamlit
+
+# =========================
+
+.streamlit/
+
+# =========================
+
+# 🔹 Logs e temporários
+
+# =========================
+
+*.log
+*.tmp
+*.temp
+
+# =========================
+
+# 🔹 Sistema operacional
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# 🔹 VS Code
+
+# =========================
+
+.vscode/
+
+# =========================
+
+# 🔹 Dados (opcional - MUITO IMPORTANTE)
+
+# =========================
+
+# Ignore datasets grandes ou sensíveis
+
+data/
+datasets/
+*.csv
+*.xlsx
+
+# =========================
+
+# 🔹 Modelos de IA (PLN)
+
+# =========================
+
+models/
+*.pt
+*.bin
+*.pkl
+
+# =========================
+
+# 🔹 Segredos
+
+# =========================
+
+.env
+.env.*
